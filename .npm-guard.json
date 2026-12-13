@@ -1,0 +1,97 @@
+{
+  "allow": {
+    "@prisma/client": [
+      "5.22.0"
+    ],
+    "prisma": [
+      "5.22.0"
+    ],
+    "vite": [
+      "5.4.21"
+    ],
+    "esbuild": [
+      "0.21.5"
+    ],
+    "prettier": [
+      "3.8.1"
+    ],
+    "typescript": [
+      "5.7.2",
+      "5.9.3"
+    ],
+    "@nuxtjs/opencollective": [
+      "0.3.2"
+    ],
+    "superagent": [
+      "8.1.2"
+    ],
+    "webpack": [
+      "5.97.1"
+    ],
+    "@prisma/fetch-engine": [
+      "5.22.0"
+    ],
+    "@prisma/engines": [
+      "5.22.0"
+    ],
+    "@swc/core": [
+      "1.15.11",
+      "1.15.18"
+    ],
+    "es-module-lexer": [
+      "1.7.0"
+    ],
+    "vitest": [
+      "0.34.6"
+    ],
+    "@smithy/credential-provider-imds": [
+      "4.2.8",
+      "4.2.12"
+    ],
+    "debug": [
+      "2.6.9"
+    ],
+    "rollup": [
+      "4.58.0",
+      "4.59.0"
+    ],
+    "tinypool": [
+      "0.7.0"
+    ],
+    "loader-runner": [
+      "4.3.1"
+    ],
+    "ts-node": [
+      "10.9.2"
+    ],
+    "why-is-node-running": [
+      "2.3.0"
+    ],
+    "@angular-devkit/core": [
+      "17.3.11"
+    ],
+    "@aws-sdk/credential-provider-login": [
+      "3.972.9",
+      "3.972.22"
+    ],
+    "@nestjs/core": [
+      "10.4.22"
+    ],
+    "@smithy/shared-ini-file-loader": [
+      "4.4.3",
+      "4.4.7"
+    ],
+    "fsevents": [
+      "2.3.3"
+    ],
+    "load-tsconfig": [
+      "0.2.5"
+    ],
+    "source-map": [
+      "0.7.4"
+    ],
+    "tsconfig-paths-webpack-plugin": [
+      "4.2.0"
+    ]
+  }
+}
